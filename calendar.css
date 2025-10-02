@@ -1,0 +1,104 @@
+body {
+  margin: 0px;
+  padding: 0px;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Outfit', sans-serif;
+}
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  background-color: #c9ffe8;
+  width: 270px;
+  height: 270px;
+  border-radius: 15px/20px;
+}
+.header {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  height: 35px;
+}
+.header > input {
+  border: none;
+  background-color: #bcf0da;
+  width: 93%;
+  height: 100%;
+  border-radius:7px;
+  padding-left: 10px !important;
+}
+input::placeholder {
+  color: #373f3e6f;
+  font-size: 11px;
+}
+input:focus {
+  outline: none;
+}
+.calendar {
+  width: 90%;
+  height: 70%;
+  display: flex;
+  flex-direction: column;
+  gap:10px
+}
+.wrapmonth {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.icons{
+  display: flex;
+  align-items:flex-end;
+}
+.forward,.backward{
+  margin:0px;
+  padding:0px;
+  background-color:#c9ffe8;
+  border:none;
+  cursor:pointer;
+}
+/* .weeks {
+  display: flex;
+  flex-direction: row;
+  font-size: 10px;
+  color: #373f3e6f;
+  justify-content: space-between;
+  padding-left: 4px;
+  padding-right: 10px;
+} */
+ .weeks {
+  display:grid;
+  grid-template-columns: repeat(7,1fr);
+  justify-items: center;
+  gap:10px 0;
+  cursor: default;
+}
+.day{
+  font-size:10px;
+  color: #373f3e6f;
+}
+.datesGrid{
+  display:grid;
+  grid-template-columns: repeat(7,1fr);
+  justify-items: center;
+  gap:7px 0;
+}
+.date {
+  display: flex;
+  font-size:11px;
+  height:18px;
+  width:18px;
+  justify-content: center;
+  align-items: center;
+}
+.date:hover {
+  background-color: #000000;
+  color:#ffffff;
+  border-radius: 2px;
+}

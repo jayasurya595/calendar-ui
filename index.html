@@ -1,0 +1,49 @@
+<html>
+
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Mona+Sans:ital,wght@0,200..900;1,200..900&family=Outfit:wght@100..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="calendar.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+  <script src="calendar.js" defer></script>
+</head>
+
+<body>
+  <div class="wrapper">
+    <div class="header">
+      <input type="text" placeholder="Search">
+    </div>
+    <div class="calendar">
+      <div class="wrapmonth">
+        <div class="MMYY"></div>
+        <div class="icons">
+          <button class="backward">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="#373f3e">
+              <path d="M15.41 16.59L10.83 12l4.58-4.59L14 6l-6 6 6 6z" />
+            </svg>
+          </button>
+          <button class="forward">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="#373f3e">
+              <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="weeks">
+        <div class="day">Sun</div>
+        <div class ="day">Mon</div>
+        <div class ="day">Tue</div> 
+        <div class ="day">Wed</div> 
+        <div class ="day">Thu</div> 
+        <div class ="day">Fri</div> 
+        <div class="day">Sat</div> 
+      </div>
+      <div class ="datesGrid"></div>
+    </div>
+  </div>
+</body>
+
+</html>

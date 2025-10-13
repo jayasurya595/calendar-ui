@@ -17,6 +17,19 @@ body {
   background-color: #c9ffe8;
   width: 270px;
   height: 270px;
+  max-height: 280px;
+  border-radius: 15px/20px;
+  transition: height 0.3s ease ;
+}
+.wrapper.six-rows{
+    display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  background-color: #c9ffe8;
+  width: 270px;
+  height: 280px;
+  max-height: 280px;
   border-radius: 15px/20px;
 }
 .header {
@@ -103,6 +116,15 @@ input:focus {
   border-radius: 2px;
 }
 .prevMonth {
+  display: flex;
+  font-size:11px;
+  height:18px;
+  width:18px;
+  justify-content: center;
+  align-items: center;
+  color: #373f3e6f;
+}
+.nextMonth {
   display: flex;
   font-size:11px;
   height:18px;

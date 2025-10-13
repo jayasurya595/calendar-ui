@@ -75,7 +75,7 @@ input:focus {
  .weeks {
   display:grid;
   grid-template-columns: repeat(7,1fr);
-  justify-items: center;
+  justify-items:center;
   gap:10px 0;
   cursor: default;
 }
@@ -101,4 +101,13 @@ input:focus {
   background-color: #000000;
   color:#ffffff;
   border-radius: 2px;
+}
+.prevMonth {
+  display: flex;
+  font-size:11px;
+  height:18px;
+  width:18px;
+  justify-content: center;
+  align-items: center;
+  color: #373f3e6f;
 }
